@@ -4,3 +4,4 @@
 fieldset label { margin: 8px 0; }
 .summary { display: flex; gap: 24px; flex-wrap: wrap; }
 pre { white-space: pre-wrap; overflow-wrap: anywhere; padding: 12px; background: #e8eef8; border-radius: 6px; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 12px; }
