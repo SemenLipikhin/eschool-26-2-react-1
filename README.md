@@ -1,16 +1,21 @@
-# React + Vite
+# React — Esoft IT School
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Домашняя работа: компоненты, состояние, списки, рефы и сайд-эффекты.
 
-Currently, two official plugins are available:
+## Запуск
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+1. Установите зависимости: `npm install`.
+2. Скопируйте `.env.example` в `.env` и укажите собственный ключ API Ninjas в переменной `API_NINJAS_KEY`.
+3. Запустите `npm run dev`.
 
-## React Compiler
+Ключ не добавляется в репозиторий и не передаётся в браузер. Прокси настроен для сервера разработки Vite; для production нужен серверный прокси.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Блоки приложения
 
-## Expanding the ESLint configuration
+- Приветствие со случайной сменой имени.
+- Заказ книг с расчётом стоимости и настройками доставки.
+- Контролируемый и неконтролируемый фильтры карточек.
+- Таймер со стартом, остановкой и перемоткой.
+- Цитаты из API Ninjas с фильтрацией по категории.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+`npm run lint` — проверка кода; `npm run build` — сборка.

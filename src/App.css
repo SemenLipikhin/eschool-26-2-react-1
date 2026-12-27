@@ -6,3 +6,6 @@ fieldset label { margin: 8px 0; }
 pre { white-space: pre-wrap; overflow-wrap: anywhere; padding: 12px; background: #e8eef8; border-radius: 6px; }
 .card-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 12px; }
 .timer-display { font: 600 48px/1.2 ui-monospace, monospace; font-variant-numeric: tabular-nums; }
+.quote { margin: 16px 0 0; padding: 18px; border-left: 4px solid #5366a0; background: #f0f4fc; }
+.quote blockquote { margin: 0 0 10px; font-size: 19px; }
+.quote figcaption { color: #475569; }
